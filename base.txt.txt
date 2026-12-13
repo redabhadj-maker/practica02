@@ -1,1 +1,2 @@
 Estructura principal del proyecto.
+Contenido de la rama main.
